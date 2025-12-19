@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ניהול חברת השכרת רכבים</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>ניהול חברת השכרת רכבים</h1>
+        <p class="sub">Class / OOP ב-JavaScript</p>
+      </header>
+
+      <section class="card">
+        <h2>שם חברת ההשכרה</h2>
+        <div class="row">
+          <input
+            id="companyName"
+            type="text"
+            placeholder="לדוגמה: Arthur Rent"
+          />
+          <button id="createCompanyBtn">צור חברה</button>
+        </div>
+        <p id="companyStatus" class="hint">עדיין לא נוצרה חברה.</p>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>הוספת רכב</h2>
+          <div class="col">
+            <input
+              id="carBrand"
+              type="text"
+              placeholder="שם חברה / מותג (לדוגמה: Toyota)"
+            />
+            <input
+              id="carModel"
+              type="text"
+              placeholder="דגם (לדוגמה: Corolla)"
+            />
+            <button id="addCarBtn">הוסף רכב</button>
+          </div>
+          <p class="hint">שם הרכב נשמר כ: <b>מותג + דגם</b></p>
+        </div>
+
+        <div class="card">
+          <h2>הוספת נסיעה לרכב</h2>
+          <div class="col">
+            <input
+              id="tripCarName"
+              type="text"
+              placeholder="שם רכב לחיפוש (לדוגמה: Toyota Corolla)"
+            />
+            <input id="renterName" type="text" placeholder="שם המשכיר" />
+            <input id="tripDate" type="date" />
+            <input id="tripKm" type="number" placeholder="קילומטרים" />
+            <button id="addTripBtn">הוסף נסיעה</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>סטטוס רכב</h2>
+          <div class="col">
+            <input
+              id="statusCarName"
+              type="text"
+              placeholder="שם רכב (לדוגמה: Hyundai Elantra)"
+            />
+            <select id="statusSelect">
+              <option value="available">פנוי</option>
+              <option value="rented">מושכר</option>
+            </select>
+            <button id="setStatusBtn">עדכן סטטוס</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>פעולות</h2>
+          <div class="actions">
+            <button id="printAvailableBtn" class="secondary">
+              הצג רכבים פנויים
+            </button>
+            <button id="bestCarBtn" class="secondary">
+              הצג רכב עם הכי הרבה ק״מ
+            </button>
+            <button id="renderAllBtn">הצג את כל הרכבים</button>
+          </div>
+          <p class="hint">הפלט מופיע למטה + הודעות קצרות יופיעו ב-toast.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="outHeader">
+          <h2>פלט</h2>
+          <button id="clearOutBtn" class="ghost">נקה</button>
+        </div>
+        <div id="output" class="output"></div>
+      </section>
+
+      <div id="toast" class="toast"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
